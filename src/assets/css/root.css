@@ -1,0 +1,17 @@
+:root {
+    --text: #fffafa;
+    --subtext: #959595;
+    --grad-l: #95bb72;
+    --grad-r: #3a2a24;
+    --accent: #dc143c;
+    --primary: #121212;
+    --secondary: #363636;
+
+    color: var(--text);
+    font-family: 'system-ui';
+    background: linear-gradient(to right, var(--grad-l), var(--grad-r));
+}
+
+body {
+    margin: 0;
+}
