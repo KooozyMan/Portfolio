@@ -63,7 +63,7 @@ function App() {
           <div className="qual-box lang">
             <span className="qual-title">Languages</span>
             <div className="qual-desc">
-              <ul>
+              <ul className='ul-sideways'>
                 <li>Arabic | Native</li>
                 <li>English | Proficient</li>
               </ul>

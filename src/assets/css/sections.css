@@ -31,7 +31,7 @@ ul {
 }
 
 .qual-box {
-    min-width: 480px;
+    /* min-width: 480px; */
     max-width: 680px;
     /* min-height: 80px; */
     /* max-height: 240px; */
@@ -107,4 +107,20 @@ ul {
     height: 20px;
     align-items: center;
     gap: 6px;
+}
+
+.lang {
+    width: 320px;
+    margin: 0 auto;
+}
+
+.ul-sideways {
+    display: flex;
+    flex-direction: row;
+    gap: 0 30px;
+}
+
+.edu {
+    width: 500px;
+    margin: 0 auto;
 }
