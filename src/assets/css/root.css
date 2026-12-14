@@ -16,6 +16,6 @@
 }
 
 body {
-    height: 914px;
+    height: fit-content;
     margin: 0;
 }

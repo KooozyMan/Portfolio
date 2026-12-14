@@ -29,7 +29,7 @@ function App() {
               </div>
               <div className="exp-date">
                 <span>Most Exp</span>
-                <hr className="exp-date-line"></hr>
+                <hr className="vr"></hr>
                 <span>Least Exp</span>
               </div>
             </span>
@@ -54,7 +54,7 @@ function App() {
               </div>
               <div className="exp-date">
                 <span>Dec 2025</span>
-                <hr className="exp-date-line"></hr>
+                <hr className="vr"></hr>
                 <span>June 2025</span>
               </div>
             </span>
@@ -69,6 +69,13 @@ function App() {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="prj-title">
+          <span className="title">Projects</span>
+          <hr className="prj" />
         </div>
       </section>
     </main>

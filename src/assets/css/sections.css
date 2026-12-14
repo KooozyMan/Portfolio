@@ -78,7 +78,7 @@ ul {
     align-items: center;
 }
 
-.exp-date-line {
+.vr {
     width: 80px;
     border-width: 1px 0 0 0;
     border-color: var(--accent);
@@ -123,4 +123,23 @@ ul {
 .edu {
     width: 500px;
     margin: 0 auto;
+}
+
+.prj-title {
+    width: 1400px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 36px;
+    margin-left:30px;
+}
+
+.prj {
+    width: 100%;
+    height: 0px;
+    border: 3px solid var(--accent);
+    border-radius: 4px;
+    margin: 14px 0;
 }
