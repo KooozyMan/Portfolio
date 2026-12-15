@@ -1,5 +1,7 @@
 import './App.css'
 import data from './assets/data/data'
+import dataProjects from './assets/data/projects'
+import starSvg from './assets/img/star.svg'
 
 function App() {
   return (
@@ -72,10 +74,24 @@ function App() {
         </div>
       </section>
 
-      <section>
+      <section className="projects-section">
         <div className="prj-title">
           <span className="title">Projects</span>
           <hr className="prj" />
+        </div>
+
+        <div className="projects">
+          {dataProjects().map((project, index) => (
+            <div key={index} className="project">
+              <span className="title">{project.title}</span>
+              <div className="score"><img src={starSvg} alt="Rating Star" width={20} />{project.score}</div>
+              <img src={project.img} alt="" height={250} width={450} />
+              <span className="desc">{project.desc}</span>
+              <div className="ts-stack">
+                {data(project.tech_stack).map((techItem, index) => (<div key={index} className="ts-item"><img src={techItem.img} width={"18px"}></img>{techItem.name}</div>))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
     </main>

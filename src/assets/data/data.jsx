@@ -86,7 +86,7 @@ const techItems = [
         'img': junitSvg,
         'score': 35,
     },
-]
+];
 
 function sortByScore(list) {
     const byScore = [...list].sort((a, b) => b.score - a.score);
