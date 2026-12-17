@@ -1,2 +1,2 @@
-# Portfolio
-My Portfolio
+# Preview Link
+[Preview Link](https://kooozyman.github.io/Portfolio/)
