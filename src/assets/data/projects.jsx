@@ -48,7 +48,7 @@ const projects = [
     {
         "title": "Letters Game",
         "desc": "It's a game of questions where the answers start with the chosen letter.",
-        "img": "lettersgamePng",
+        "img": "https://github.com/user-attachments/assets/96aad95a-ecd2-4a20-b766-d32aba59fc46",
         "score": 3.5,
         "note": "I enjoyed making it and hosting it for my friends, but the ui is questionable, and the questions are not the best.",
         "link": "",
@@ -64,8 +64,8 @@ const projects = [
     {
         "title": "Friends Feud",
         "desc": "A remake of Family Feud",
-        "img": "friendsfeudPng",
-        "score": 3.6,
+        "img": "https://github.com/user-attachments/assets/dea01dd0-6949-4fac-af70-c688ea3b994e",
+        "score": 2.6,
         "note": "It has some questionable design desicions :p but it works !!",
         "link": "",
         "tech_stack": [
@@ -80,7 +80,7 @@ const projects = [
     {
         "title": "Bloggy",
         "desc": "Trying out django for the first time with a blog site project",
-        "img": "bloggyPng",
+        "img": "https://github.com/user-attachments/assets/d1c01cb2-7c8b-473b-ac05-f475f92ca626",
         "score": 3.4,
         "note": "I love the design i came up with, but the idea is too generic.",
         "link": "",
