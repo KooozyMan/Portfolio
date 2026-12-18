@@ -65,6 +65,7 @@
 }
 
 .project .score {
+    position: relative;
     grid-area: b;
     display: flex;
     font-weight: bold;
@@ -73,6 +74,42 @@
     justify-content: space-between;
     margin: auto 0;
     background: var(--secondary);
+}
+
+.project .score:hover {
+    cursor: pointer;
+}
+
+.score::before, .score::after {
+    opacity: 0;
+}
+
+.score:hover::before, .score:hover::after {
+    opacity: 1;
+}
+
+.score::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    left: 32.5px;
+    border-width: 17px 10px 0;
+    border-style: solid;
+    border-color: var(--primary) transparent transparent transparent;
+}
+
+.score::after {
+    content: "This rating shows how proud I am of a project, Click to see my Notes";
+    font-size: 14px;
+    position: absolute;
+    width: 240px;
+    padding: 6px 10px;
+    border: 1px solid;
+    border-color: var(--accent) var(--accent) transparent transparent;
+    border-radius: 6px;
+    background-color: var(--primary);
+    top: -90px;
+    left: -190px;
 }
 
 .project .desc {
