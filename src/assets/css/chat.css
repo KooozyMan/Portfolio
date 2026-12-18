@@ -1,0 +1,31 @@
+.chat {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 32px;
+    right: 32px;
+    width: 70px;
+    height: 70px;
+    padding: 5px;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    background-color: var(--secondary);
+}
+
+.chat-box {
+    position: absolute;
+    top: -450px;
+    left: -320px;
+    width: 400px;
+    height: 400px;
+    background-color: var(--secondary);
+    border: 2px solid var(--accent);
+    padding: 10px;
+    border-color: var(--accent) var(--accent) transparent transparent;
+    opacity: 0;
+}
+
+.visible {
+    opacity: 1;
+}

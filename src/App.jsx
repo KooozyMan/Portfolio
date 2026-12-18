@@ -1,9 +1,21 @@
+import { useState } from 'react'
 import './App.css'
 import data from './assets/data/data'
 import dataProjects from './assets/data/projects'
 import starSvg from './assets/img/star.svg'
+import chatSvg from './assets/img/chat.svg'
 
 function App() {
+  const [chatVisible, setChatVisible] = useState(false);
+  const [messages, setMessages] = useState([]);
+
+  const handleNewMessage = (message) => {
+    setMessages((oldMessages) => [...oldMessages, message]);
+    setChatVisible(true);
+
+    return;
+  }
+
   return (
     <main>
       <section className="info">
@@ -84,7 +96,7 @@ function App() {
           {dataProjects().map((project, index) => (
             <div key={index} className="project">
               <span className="title">{project.title}</span>
-              <div className="score"><img src={starSvg} alt="Rating Star" width={20} />{project.score}</div>
+              <div className="score" onClick={() => (handleNewMessage(project.note))}><img src={starSvg} alt="Rating Star" width={20} />{project.score}</div>
               <img src={project.img} alt="" height={250} width={450} />
               <span className="desc">{project.desc}</span>
               <div className="ts-stack">
@@ -94,6 +106,14 @@ function App() {
           ))}
         </div>
       </section>
+
+      <div className="chat" onClick={() => (setChatVisible(!chatVisible))}>
+        <div className={`chat-box ${(chatVisible) ? 'visible' : ''}`}>
+          <div className="user"></div>
+          <div className="messages">{messages.map((content, index) => (<div key={index} className="message">{content}</div>))}</div>
+        </div>
+        <img src={chatSvg} alt="" width={70} />
+      </div>
     </main>
   )
 }
