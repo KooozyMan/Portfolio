@@ -8,9 +8,15 @@ import meJpg from './assets/img/me.jpg'
 function App() {
   const [chatVisible, setChatVisible] = useState(false);
   const [messages, setMessages] = useState([]);
+  const [timeStamps, setTimeStamps] = useState([]);
 
   const handleNewMessage = (message) => {
+    if (messages.length > 2) {
+      setMessages(() => messages.slice(-2));
+      setTimeStamps(() => timeStamps.slice(-2));
+    }
     setMessages((oldMessages) => [...oldMessages, message]);
+    setTimeStamps((oldTimes) => [...oldTimes, new Date().toString().split(' ')[4].slice(0, 5)])
     setChatVisible(true);
 
     return;
@@ -109,12 +115,12 @@ function App() {
       </section>
 
       <div className="chat" >
-        <div className={`chat-box ${(chatVisible) ? 'visible' : ''}`} hidden={(chatVisible) ? '' : 'hidden'}>
+        <div className={`chat-box ${(chatVisible) ? 'visible' : ''}`} >
           <div className="user">
             <img src={meJpg} alt="" />
             <span>Omar Rouzi</span>
           </div>
-          <div className="messages">{messages.map((content, index) => (<div key={index} className="message">{content}</div>))}</div>
+          <div className="messages">{messages.map((content, index) => (<div key={index} className="message"><span>{content}</span><br /><span className="sub-title">{timeStamps[index]}</span></div>))}</div>
         </div>
         <img src={chatSvg} alt="" width={70} onClick={() => (setChatVisible(!chatVisible))} />
       </div>
