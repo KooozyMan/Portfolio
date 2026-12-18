@@ -11,7 +11,14 @@ ul {
 .info {
     justify-content: center;
     align-items: center;
+    gap: 50px;
     font-size: 28px;
+}
+
+.info img {
+    border-radius: 50%;
+    background: linear-gradient(125deg, var(--grad-1) 10%, var(--grad-2) 20%, var(--grad-3) 60%, var(--grad-4) 85%) border-box;
+    border: 3px solid transparent;
 }
 
 .quals {

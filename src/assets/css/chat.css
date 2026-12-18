@@ -19,11 +19,50 @@
     left: -320px;
     width: 400px;
     height: 400px;
-    background-color: var(--secondary);
+    background-color: var(--primary);
     border: 2px solid var(--accent);
     padding: 10px;
     border-color: var(--accent) var(--accent) transparent transparent;
+    border-radius: 10px;
     opacity: 0;
+}
+
+.user {
+    display: grid;
+    grid-template-areas: "a b";
+    grid-template-columns: 45px auto;
+    align-items: center;
+    padding: 8px 12px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: var(--secondary);
+    border: 2px solid var(--accent);
+    border-color: transparent transparent var(--accent) transparent;
+}
+
+.user img {
+    grid-area: a;
+    width: 32px;
+    border-radius: 50%;
+}
+
+.user span {
+    grid-area: b;
+}
+
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 8px;
+    height: 320px;
+    overflow-y: scroll;
+}
+
+.message {
+    background-color: var(--secondary);
+    border-radius: 6px;
+    padding: 4px 8px;
 }
 
 .visible {

@@ -26,6 +26,7 @@
     800px 800px,
     100% 100%;
     background-repeat: repeat, repeat, repeat, repeat, no-repeat;
+    scrollbar-color: var(--accent) var(--secondary);
 }
 
 body {
