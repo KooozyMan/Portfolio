@@ -23,7 +23,7 @@ const projects = [
     {
         "title": "Atomic Question",
         "desc": "Party game online with friends",
-        "img": "atomicquestionPng",
+        "img": Gif,
         "score": 2.0,
         "note": "I like the game but we vibe coded so i don't feel any connection to it :p",
         "link": "",
@@ -38,7 +38,7 @@ const projects = [
     {
         "title": "Attendance System",
         "desc": "a full attendance system with recording, auditing, reviewing, and exporting the attendance of an organization",
-        "img": "attendancesystemPng",
+        "img": Gif,
         "score": 4.1,
         "note": "This was my first fullstack application so even though I love how it turned out it has a lot of spaghetti.",
         "link": "",
