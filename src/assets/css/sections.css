@@ -23,12 +23,42 @@ ul {
 
 .quals {
     width: 1400px;
+    display: grid;
     justify-content: center;
     align-items: start;
-    flex-direction: row;
-    gap: 0 20px;
-    flex-wrap: wrap;
-    margin: 0 auto;
+    gap: 10px 20px;
+    grid-template-columns: repeat(2, 700px);
+    grid-template-areas:
+    "edu exp"
+    "tech exp"
+    "lang exp";
+    margin: 0 auto 70px;
+}
+
+.edu {
+    grid-area: edu;
+}
+
+.edu-desc {
+    display: inherit;
+    grid-template-columns: 546px 130px;
+    grid-template-areas: "left right";
+}
+
+.gpa {
+    font-weight: bold;
+}
+
+.exp {
+    grid-area: exp;
+}
+
+.tech {
+    grid-area: tech;
+}
+
+.lang {
+    grid-area: lang;
 }
 
 .quals-col {
@@ -62,8 +92,8 @@ ul {
 
 .qual-desc {
     display: inherit;
-    justify-content: space-between;
-    /* gap: 40px; */
+    grid-template-columns: 600px 76px;
+    grid-template-areas: "left right";
 }
 
 .qual-info {
@@ -80,9 +110,10 @@ ul {
 }
 
 .exp-date {
-    display: inherit;
+    display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
 }
 
 .vr {
@@ -96,7 +127,7 @@ ul {
 
 .ts-stack {
     height: fit-content;
-    display: inherit;
+    display: flex;
     flex-direction: row;
     justify-content: start;
     align-items: start;
@@ -116,19 +147,9 @@ ul {
     gap: 6px;
 }
 
-.lang {
-    width: 320px;
-    margin: 0 auto;
-}
-
 .ul-sideways {
     display: flex;
     flex-direction: row;
     gap: 0 30px;
-}
-
-.edu {
-    width: 500px;
-    margin: 0 auto;
 }
 
