@@ -46,6 +46,8 @@ ul {
 }
 
 .gpa {
+    display: inherit;
+    justify-content: center;
     font-weight: bold;
 }
 
