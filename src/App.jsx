@@ -22,10 +22,19 @@ function App() {
     return;
   }
 
+  const pagination = (projects) => {
+    let pages = []
+    for (let i = 0; i < dataProjects().length; i += 6) {
+      pages.push(projects.slice(i, i + 6))
+    }
+
+    return pages;
+  }
+
   return (
     <main>
       <section className="info">
-        <img src={meJpg} alt="" width={256} />
+        <img src={meJpg} className="me" />
         <span>Hi my name is <strong>Omar Rouzi</strong> and, I'm a <strong>Software Engineer</strong></span>
       </section>
 
@@ -95,19 +104,26 @@ function App() {
           <hr className="prj" />
         </div>
 
-        <div className="projects">
-          {dataProjects().map((project, index) => (
-            <div key={index} className="project">
-              <span className="title">{project.title}</span>
-              <div className="score" onClick={() => (handleNewMessage(project.note))}><img src={starSvg} alt="Rating Star" width={20} />{project.score}</div>
-              <img src={project.img} alt="" height={250} width={450} />
-              <span className="desc">{project.desc}</span>
-              <div className="ts-stack">
-                {data(project.tech_stack).map((techItem, index) => (<div key={index} className="ts-item"><img src={techItem.img} width={"18px"}></img>{techItem.name}</div>))}
-              </div>
+
+
+        <div className="project-pages">
+          {pagination(dataProjects()).map((page, pageIndex) => (
+            <div key={pageIndex} className="projects">
+              {page.map((project, index) => (
+                <div key={index} className="project">
+                  <span className="title">{project.title}</span>
+                  <div className="score" onClick={() => (handleNewMessage(project.note))}><img src={starSvg} alt="Rating Star" width={20} />{project.score}</div>
+                  <img src={project.img} alt="" height={250} width={450} />
+                  <span className="desc">{project.desc}</span>
+                  <div className="ts-stack">
+                    {data(project.tech_stack).map((techItem, index) => (<div key={index} className="ts-item"><img src={techItem.img} width={"18px"}></img>{techItem.name}</div>))}
+                  </div>
+                </div>
+              ))}
             </div>
           ))}
         </div>
+
       </section>
 
       <div className="chat" >

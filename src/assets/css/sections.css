@@ -19,6 +19,7 @@ ul {
     border-radius: 50%;
     background: linear-gradient(125deg, var(--grad-1) 10%, var(--grad-2) 20%, var(--grad-3) 60%, var(--grad-4) 85%) border-box;
     border: 3px solid transparent;
+    width: 256px;
 }
 
 .quals {
@@ -61,12 +62,6 @@ ul {
 
 .lang {
     grid-area: lang;
-}
-
-.quals-col {
-    display: inherit;
-    flex-direction: column;
-    gap: 8px 0;
 }
 
 .qual-box {
@@ -112,10 +107,13 @@ ul {
 }
 
 .exp-date {
-    display: flex;
-    flex-direction: column;
+    display: grid;
     align-items: center;
     justify-content: center;
+    grid-area:
+    "first"
+    "line"
+    "last";
 }
 
 .vr {
@@ -155,3 +153,39 @@ ul {
     gap: 0 30px;
 }
 
+@media (max-width: 450px) {
+    .info {
+        width: 300px;
+        height: 300px;
+        gap: 10px;
+        margin: 0 auto;
+    }
+    .info span {
+        text-wrap: wrap;
+    }
+    .info img {
+        width: 80px;
+    }
+    .quals {
+        width: 300px;
+        height: auto;
+        grid-template-columns: 300px;
+        grid-template-areas:
+        "edu" 
+        "exp" 
+        "tech" 
+        "lang";
+    }
+    .qual-box {
+        width: 280px;
+    }
+    .qual-desc {
+        grid-template-columns: 200px 76px;
+    }
+    .edu-desc {
+        grid-template-columns: 200px 76px;
+    }
+    .vr {
+        width: 100px;
+    }
+}
